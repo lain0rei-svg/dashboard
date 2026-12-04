@@ -36,7 +36,7 @@
     "verification": "PARTIAL",
     "distributing": false,
     "state": "updated",
-    "checkedAt": "2026-12-04T01:59:47+00:00",
+    "checkedAt": "2026-12-04T14:51:39+00:00",
     "history": [
       {
         "date": "2026-11-13",
@@ -93,6 +93,13 @@
         "daily": 0.06,
         "source": "https://fundsresearch.investments.hsbc.com.cn/rbwm/Overview.aspx?code=968048",
         "retrievedAt": "2026-12-04T01:59:47+00:00"
+      },
+      {
+        "date": "2026-12-03",
+        "nav": "18.10",
+        "daily": 0.67,
+        "source": "https://fundsresearch.investments.hsbc.com.cn/rbwm/Overview.aspx?code=968048",
+        "retrievedAt": "2026-12-04T14:51:39+00:00"
       }
     ]
   },
@@ -109,7 +116,7 @@
     "verification": "PARTIAL",
     "distributing": false,
     "state": "updated",
-    "checkedAt": "2026-12-04T01:59:47+00:00",
+    "checkedAt": "2026-12-04T14:51:39+00:00",
     "history": [
       {
         "date": "2026-11-13",
@@ -166,6 +173,13 @@
         "daily": 0.11,
         "source": "https://fundsresearch.investments.hsbc.com.cn/rbwm/Overview.aspx?code=968046",
         "retrievedAt": "2026-12-04T01:59:47+00:00"
+      },
+      {
+        "date": "2026-12-03",
+        "nav": "18.22",
+        "daily": 0.66,
+        "source": "https://fundsresearch.investments.hsbc.com.cn/rbwm/Overview.aspx?code=968046",
+        "retrievedAt": "2026-12-04T14:51:39+00:00"
       }
     ]
   },
@@ -182,7 +196,7 @@
     "verification": "PARTIAL",
     "distributing": false,
     "state": "updated",
-    "checkedAt": "2026-12-04T01:59:47+00:00",
+    "checkedAt": "2026-12-04T14:51:39+00:00",
     "history": [
       {
         "date": "2026-09-09",
@@ -253,6 +267,13 @@
         "daily": -0.09,
         "source": "https://fundsresearch.investments.hsbc.com.cn/rbwm/Overview.aspx?code=968054",
         "retrievedAt": "2026-12-04T01:59:47+00:00"
+      },
+      {
+        "date": "2026-12-03",
+        "nav": "11.01",
+        "daily": 0.09,
+        "source": "https://fundsresearch.investments.hsbc.com.cn/rbwm/Overview.aspx?code=968054",
+        "retrievedAt": "2026-12-04T14:51:39+00:00"
       }
     ]
   },
