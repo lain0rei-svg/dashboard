@@ -35,8 +35,8 @@
     "bank": "汇丰中国",
     "verification": "PARTIAL",
     "distributing": false,
-    "state": "error",
-    "checkedAt": "2026-12-18T06:36:13+00:00",
+    "state": "updated",
+    "checkedAt": "2026-12-18T16:47:14+00:00",
     "history": [
       {
         "date": "2026-11-13",
@@ -163,6 +163,13 @@
         "daily": 0.47,
         "source": "https://fundsresearch.investments.hsbc.com.cn/rbwm/Overview.aspx?code=968048",
         "retrievedAt": "2026-12-17T17:13:29+00:00"
+      },
+      {
+        "date": "2026-12-17",
+        "nav": "17.32",
+        "daily": 1.46,
+        "source": "https://fundsresearch.investments.hsbc.com.cn/rbwm/Overview.aspx?code=968048",
+        "retrievedAt": "2026-12-18T16:47:14+00:00"
       }
     ]
   },
@@ -178,8 +185,8 @@
     "bank": "汇丰中国",
     "verification": "PARTIAL",
     "distributing": false,
-    "state": "error",
-    "checkedAt": "2026-12-18T06:36:13+00:00",
+    "state": "updated",
+    "checkedAt": "2026-12-18T16:47:14+00:00",
     "history": [
       {
         "date": "2026-11-13",
@@ -306,6 +313,13 @@
         "daily": 0.29,
         "source": "https://fundsresearch.investments.hsbc.com.cn/rbwm/Overview.aspx?code=968046",
         "retrievedAt": "2026-12-17T17:13:29+00:00"
+      },
+      {
+        "date": "2026-12-17",
+        "nav": "17.30",
+        "daily": 1.53,
+        "source": "https://fundsresearch.investments.hsbc.com.cn/rbwm/Overview.aspx?code=968046",
+        "retrievedAt": "2026-12-18T16:47:14+00:00"
       }
     ]
   },
@@ -321,8 +335,8 @@
     "bank": "汇丰中国",
     "verification": "PARTIAL",
     "distributing": false,
-    "state": "error",
-    "checkedAt": "2026-12-18T06:36:13+00:00",
+    "state": "updated",
+    "checkedAt": "2026-12-18T16:47:14+00:00",
     "history": [
       {
         "date": "2026-09-09",
@@ -463,6 +477,13 @@
         "daily": -0.09,
         "source": "https://fundsresearch.investments.hsbc.com.cn/rbwm/Overview.aspx?code=968054",
         "retrievedAt": "2026-12-17T17:13:29+00:00"
+      },
+      {
+        "date": "2026-12-17",
+        "nav": "11.09",
+        "daily": -0.45,
+        "source": "https://fundsresearch.investments.hsbc.com.cn/rbwm/Overview.aspx?code=968054",
+        "retrievedAt": "2026-12-18T16:47:14+00:00"
       }
     ]
   },
