@@ -35,8 +35,8 @@
     "bank": "汇丰中国",
     "verification": "PARTIAL",
     "distributing": false,
-    "state": "updated",
-    "checkedAt": "2026-12-31T07:57:36+00:00",
+    "state": "unchanged",
+    "checkedAt": "2026-12-31T18:46:22+00:00",
     "history": [
       {
         "date": "2026-11-13",
@@ -241,8 +241,8 @@
     "bank": "汇丰中国",
     "verification": "PARTIAL",
     "distributing": false,
-    "state": "updated",
-    "checkedAt": "2026-12-31T07:57:36+00:00",
+    "state": "unchanged",
+    "checkedAt": "2026-12-31T18:46:22+00:00",
     "history": [
       {
         "date": "2026-11-13",
@@ -447,8 +447,8 @@
     "bank": "汇丰中国",
     "verification": "PARTIAL",
     "distributing": false,
-    "state": "updated",
-    "checkedAt": "2026-12-31T07:57:36+00:00",
+    "state": "unchanged",
+    "checkedAt": "2026-12-31T18:46:22+00:00",
     "history": [
       {
         "date": "2026-09-09",
